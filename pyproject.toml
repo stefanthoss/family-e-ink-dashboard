@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "family-e-ink-dashboard"
-version = "0.12.0"
+version = "0.13.0"
 description = "E-Ink dashboard showing weather and a family calendar running on an Inkplate 10, rendering done in a Docker container"
 authors = ["speedyg0nz", "stefanthoss"]
 license = "Apache License 2.0"
@@ -9,18 +9,18 @@ package-mode = false
 
 [tool.poetry.dependencies]
 python = "^3.14"
-fastapi = "^0.162.0"
+fastapi = "^0.166.0"
 jinja2 = "^3.1.6"
 pillow = "^13.0.0"
 pytz = "^2026.6"
-recurring-ical-events = "^3.8.2"
+recurring-ical-events = "^3.10.3"
 requests = "^2.34.2"
-selenium = "^4.52.0"
+selenium = "^4.54.0"
 structlog = "^26.1.0"
-uvicorn = "^0.54.0"
+uvicorn = "^0.56.0"
 
 [tool.poetry.group.dev.dependencies]
-ruff = "^0.17.3"
+ruff = "^0.17.6"
 pytest = "^9.2.0"
 pytest-mock = "^3.17.0"
 pytest-cov = "^7.1.0"
