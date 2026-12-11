@@ -24,7 +24,7 @@ from render.render import RenderHelper
 cfg = DashboardConfig.get_config()
 BACKGROUND_IMAGE_PATH = Path(__file__).resolve().parent / "render" / "background.png"
 
-app = FastAPI(title="Family E-Ink Dashboard Server", version="0.12.0")
+app = FastAPI(title="Family E-Ink Dashboard Server", version="0.13.0")
 
 logger = structlog.get_logger()
 
